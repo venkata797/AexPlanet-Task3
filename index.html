@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 3 - Advanced Styling & JS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>ApexPlanet Internship Task 3</h1>
+    <p>Advanced Styling & JavaScript</p>
+  </header>
+
+  <section class="carousel-section">
+    <h2>Image Carousel</h2>
+    <div class="carousel">
+      <img src="https://via.placeholder.com/600x300?text=Image+1" class="carousel-image" alt="Image 1">
+      <img src="https://via.placeholder.com/600x300?text=Image+2" class="carousel-image" alt="Image 2">
+      <img src="https://via.placeholder.com/600x300?text=Image+3" class="carousel-image" alt="Image 3">
+    </div>
+    <button onclick="prevSlide()">Prev</button>
+    <button onclick="nextSlide()">Next</button>
+  </section>
+
+  <section class="api-section">
+    <h2>Random Joke Generator</h2>
+    <button onclick="fetchJoke()">Get a Joke</button>
+    <p id="joke"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
